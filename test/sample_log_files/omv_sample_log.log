@@ -6,3 +6,4 @@
 2025-03-15T14:01:11+01:00 my_open_media_vault_server_X php8.2-common: php_invoke ftp: already enabled for PHP 8.2 fpm sapi
 2026-05-05T07:02:47+01:00 my_open_media_vault_server_X omv-engined[336633]:
 2026-11-22T07:35:42+01:00 my_open_media_vault_server_X samba-recycle-d4e72a16-1071-4c5d Please wait, empty recyle bin of </Some/Path/> ...
+2026-12-01T02:34:37+01:00 my_open_media_vault_server_X zed: eid=26 class=scrub_finish pool='generic_zfs_pool'
